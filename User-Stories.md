@@ -19,6 +19,27 @@ Registered users should be able to log into the website via the a button present
 * Unregistered & Unauthorized users should be presented an option to experience the site as a guest without needing to sign up or log in.
   * The /signup and /login pages present a Demo button to log in and access all site functionality without needing to create or log in to a user.
 
+# Photo (full CRUD)
+
+## Create Photo
+  * As a logged in user, I want to be able to post a photo to my photo stream.
+    * When I’m on the /photos/upload page:
+      *  I can upload a file that contains the proper image extension.
+ 
+## View Photo
+  * As a logged in user, I want to be able to view all of my uploaded photos in my photo stream.
+    * When I’m on the /photos/:userId page:
+      * I can view all of the photos that I have posted.
+
+## Update Photo
+  * As a logged in user, I want to be able to update the information associated with a single photo that I post.
+    * When I’m on the /photos/:userId page:
+      * I can click the edit icon to update the photo’s description and/or title. 
+
+## Delete Photo
+  * As a logged in user, I want to be able to remove any photo that I have posted to my photo stream.
+    * When I’m on the /photos/:userId page: 
+      * I can click the delete icon to remove the photo that I don’t want to show on my photo steam. 
 
 # Comments 
 
