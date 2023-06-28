@@ -1,27 +1,35 @@
 ### Landing Page w/out user logged in
-* phlickr.com/
+* snapr.com/
 
 ### Sign-up Page
-* phlickr.com/sign-up
+* snapr.com/sign-up
 
 ### Login Page
-* phlickr.com/login
+* snapr.com/login
 
 ### Landing page w/ user logged  in / activity feed of images 
-* phlickr.com/
+* snapr.com/
+
+### Explore Page
+* snapr.com/explore
 
 ### Image clicked from activity feed
-* phlickr.com/photos/:photoId
+* snapr.com/photos/:photoId
+
+### You page About 
+* snapr.com/people/:userId
 
 ### You page Photostream
-* phlickr.com/:userId
+* snapr.com/photos/:userId
 
 ### You page Albums
-* phlickr.com/:userId/albums
+* snapr.com/photos/:userId/albums
 
 ### You page Favorites
-* phlickr.com/:userId/favorites
-
+* snapr.com/photos/:userId/favorites
+ 
+### Post Photo page
+* snapr.com/photos/upload
 
 
 
