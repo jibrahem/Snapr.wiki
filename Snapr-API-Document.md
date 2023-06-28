@@ -9,7 +9,7 @@
 <!--!!START SILENT -->
 <!-- Database Table Models>
 
-[phlikr-database-schema]: 
+[phlikr-database-schema]: https://user-images.githubusercontent.com/6230804/249611686-a6cb870f-f7b9-42f0-aecc-5ce36c0986d3.png
 [phlikr-db-diagram-info]: 
 <!--!!END -->
 <!--!!ADD -->
