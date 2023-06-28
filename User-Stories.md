@@ -20,23 +20,23 @@ Registered users should be able to log into the website via the a button present
   * The /signup and /login pages present a Demo button to log in and access all site functionality without needing to create or log in to a user.
 
 
-### Comments/Reviews (full CRUD)
-* Create Comments/Reviews
+# Comments (full CRUD)
+## Create Comments/Reviews
   * As a logged in user, I want to be able to post new comments on a sigle image.
     * When I'm on the /images/:imageId page:
       * I can write and submit new comments.
     
-* View Comments/Reviews
+## View Comments/Reviews
   * As a logged in or logged out user, I want to be able to view a single image and its associated comments.
     * When I'm on the /images/:imageId page: 
       * I can view the image as well as the associated comments.
 
-* Updating Comment/Review
+## Updating Comment/Review
   * As a logged in user, I want to be able to edit my comments by clicking an Edit button.
     * When I'm on the /images/:imageId page: 
       * I can click "Edit" to make permanent changes to comments I have posted.
 
-  * Deleting Comment/Review
+## Deleting Comment/Review
     * As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with the image.
       * When I'm on the the /plants/:plantId
         * I can click "Delete" to permanently delete a comment I have posted.
