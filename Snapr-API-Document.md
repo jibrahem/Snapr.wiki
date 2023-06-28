@@ -1,5 +1,5 @@
 <!--!!START SILENT -->
-# Flickr Clone
+# Snapr Clone
 <!--!!END -->
 <!--!!ADD -->
 <!-- # `Phlikr` -->
@@ -9,8 +9,8 @@
 <!--!!START SILENT -->
 <!-- Database Table Models>
 
-[phlikr-database-schema]: 
-[phlikr-db-diagram-info]: 
+[snapr-database-schema]: 
+[snapr-db-diagram-info]: 
 <!--!!END -->
 <!--!!ADD -->
 <!-- `<insert database schema design here>` -->
@@ -25,7 +25,7 @@
 All endpoints that require a current user to be logged in.
 
 * Request: endpoints that require authentication
-* Error Response: Require authenticationk
+* Error Response: Require authentication
   * Status Code: 401
   * Headers:
     * Content-Type: application/json
