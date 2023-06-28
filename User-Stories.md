@@ -19,7 +19,7 @@ Registered users should be able to log into the website via the a button present
 * Unregistered & Unauthorized users should be presented an option to experience the site as a guest without needing to sign up or log in.
   * The /signup and /login pages present a Demo button to log in and access all site functionality without needing to create or log in to a user.
 
-# Photo (full CRUD)
+# Photos (full CRUD)
 
 ## Create Photos
   * As a logged in user, I want to be able to post a photo to my photo stream.
