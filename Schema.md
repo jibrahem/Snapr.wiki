@@ -1,6 +1,6 @@
 ![image](https://github.com/jibrahem/Phlikr/assets/6230804/a6cb870f-f7b9-42f0-aecc-5ce36c0986d3)
 
-'''
+````
 Table Users {
   id INTEGER PK 
   username VARCHAR unique
@@ -54,4 +54,4 @@ Table User_Favorites {
   user_id INTEGER PK [ref: > Users.id]
   image_id INTEGER [ref: > Images.id]
 }
-'''
+````
