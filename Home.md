@@ -1,1 +1,1 @@
-Welcome to the Phlikr wiki!
+Welcome to the Snapr wiki!
