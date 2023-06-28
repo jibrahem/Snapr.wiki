@@ -1,4 +1,4 @@
-# Phlikr, a place to post your images and share with the world!
+# Snapr, a place to post your images and share with the world!
 ## 1. User login, log out, sign up, and demo user.
 * New user can sign up 
 * Existing user can login and log out
