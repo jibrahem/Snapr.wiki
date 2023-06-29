@@ -62,3 +62,15 @@ Registered users should be able to log into the website via the a button present
   * As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with the image.
     * When I'm on the /images/:imageId page: 
       * I can click the "Delete" button to permanently delete a comment I have posted.
+
+#Album
+## Creating an album
+* As a logged in user, I should be able to select photos I’ve made to create an album
+  * I should see a button to create a new album when I’m at the album tab of my user page.
+    * I should be presented with a form with a title and description fields for my album
+##Editing an album  
+* After creating a new album I should be shown my existing photos and be able to select which ones I would like to add to the album
+  * When viewing existing albums that I created I should see an option to edit them
+    * Selecting delete should remove my album but not its photos
+    * Selecting edit details should present me with a prepopulated form to edit the album title, description and to select an album cover photo from images contained in the album
+    * Selecting edit photos should present me with  existing photos with previously selected photos prepopulated
