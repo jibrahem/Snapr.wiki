@@ -63,7 +63,7 @@ Registered users should be able to log into the website via the a button present
     * When I'm on the /images/:imageId page: 
       * I can click the "Delete" button to permanently delete a comment I have posted.
 
-#Album
+# Album
 ## Creating an album
 * As a logged in user, I should be able to select photos I’ve made to create an album
   * I should see a button to create a new album when I’m at the album tab of my user page.
