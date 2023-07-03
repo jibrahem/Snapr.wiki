@@ -349,6 +349,18 @@ Returns all the images owned (created) by the current user.
           "taken_on": "2021-11-19 20:39:36",
           "uploaded_on": "2021-11-19 20:39:36",
         }
+        "user": {
+          "id": 1,
+          "firstName": "John",
+          "lastName": "Smith"
+          },
+        "comments":{
+          "id": 1,
+          "description": " ",
+          "user_id": 1,
+          "created_at":" ",
+          "updated_at":" ",
+         },
       ]
     }
     ```
