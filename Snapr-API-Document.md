@@ -309,6 +309,11 @@ Returns all the images.
           "taken_on": "2021-11-19 20:39:36",
           "uploaded_on": "2021-11-19 20:39:36",
         },
+        "user": {
+          "id": 1,
+          "firstName": "John",
+          "lastName": "Smith"
+          },
       
     ]
   }
