@@ -1,4 +1,4 @@
-![image](https://github.com/jibrahem/Phlikr/assets/6230804/a6cb870f-f7b9-42f0-aecc-5ce36c0986d3)
+![image](https://github.com/jibrahem/Snapr/assets/6230804/16db04af-ad17-4be6-bc0c-7940f269d63b)
 
 ````
 Table Users {
@@ -11,7 +11,18 @@ Table Users {
   email VARCHAR
   profile_photo VARCHAR
   cover_photo VARCHAR
+  biography VARCHAR
   age INTEGER
+  occupation VARCHAR
+  hometown VARCHAR
+  city VARCHAR
+  country VARCHAR
+  website VARCHAR
+  facebook VARCHAR
+  twitter VARCHAR
+  instagram VARCHAR
+  pinterest VARCHAR
+  tumblr VARCHAR
 }
 
 Table Images {
@@ -23,22 +34,9 @@ Table Images {
   taken_on datetime
   uploaded_on timestamp
   view_count INTEGER
+  showcase BOOLEAN
 }
 
-Table Albums {
-  id INTEGER PK
-  user_id INTEGER [ref: > Users.id]
-  title VARCHAR
-  description VARCHAR
-  cover_photo VARCHAR
-  updatedAt timestamp
-}
-
-Table Albums_Images {
-  id INTEGER PK
-  album_id INTEGER PK [ref: > Albums.id]
-  image_id INTEGER [ref: > Images.id]
-}
 
 Table Comments {
   id INTEGER PK
