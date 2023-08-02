@@ -8,7 +8,7 @@
 # Database Schema Design
 <!--!!START SILENT -->
 <!-- Database Table Models>
-
+![image](https://github.com/jibrahem/Snapr/assets/6230804/16db04af-ad17-4be6-bc0c-7940f269d63b)
 [Snapr-database-schema]: https://user-images.githubusercontent.com/6230804/249611686-a6cb870f-f7b9-42f0-aecc-5ce36c0986d3.png
 [Snapr-db-diagram-info]: 
 <!--!!END -->
