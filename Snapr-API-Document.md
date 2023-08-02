@@ -18,32 +18,72 @@
 
 # Backend Routes
 
-### Users
+## Users
 ```
 GET /api/users/
 ```
 
-Returns the information for all users
-
+* Returns the information for all users
+```
 GET /api/users/:id
-
+```
 Returns the information for one user
-Sessions
+
+```
+DELETE /api/users/deleteuser/:id
+```
+* Deletes current user
+
+```
+POST /api/users/:id/profile_photo
+```
+* Updates user profile photo
+
+```
+POST /api/users/:id/cover_photo
+```
+* Updates user cover photo
+
+```
+GET /api/users/:id/details
+```
+* returns user profile details
+
+```
+GET /api/users/showcase/:id
+```
+* returns user profile showcase
+
+```
+POST /api/users/update/showcase
+```
+* Updates user profile showcase
+
+```
+POST /api/users/:id/details/:formType
+```
+* Updates user profile details
+## Sessions
+```
 GET /api/auth/
-
+```
 Returns the information for the logged in user
+```
 POST /api/auth/signup
-
+```
 Signs a new user up
+```
 POST /api/auth/login
-
+```
 Logs in a user
+```
 DELETE /api/auth/
-
+```
 Logs out a user
-Systems
+Users
+```
 GET /api/systems/
-
+```
 Returns the information for all systems
 POST /api/systems/
 
