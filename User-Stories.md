@@ -66,9 +66,17 @@ Registered users should be able to log into the website via the a button present
       * I can click the "Delete" button to permanently delete a comment I have posted.
 
 # Favorites
+
 ## Selecting favorites
+
 * As a logged in user, I should be able to select photos to add them to my favorites
   * when viewing images on a single image page I should see an star icon that I can click on to toggle whether an image is in my favorites, the icon should be filled in when it is in my favorites and should just be the outline when it is not in my favorites.
+
 ## Viewing favorites 
+
 * As a logged in user, I should aggregately view my favorites from the favorites tab under my user profile.
 * I should also be able to remove toggle the favorite status from this page as well
+
+## Deleting favorites
+
+* As a logged in user, I should be able to click on the presented filled in star icon on any image that I have favorited to remove it from my favorites list.
