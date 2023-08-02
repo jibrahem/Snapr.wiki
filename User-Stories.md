@@ -19,6 +19,8 @@ Registered users should be able to log into the website via the a button present
 * Unregistered & Unauthorized users should be presented an option to experience the site as a guest without needing to sign up or log in.
   * The /signup and /login pages present a Demo button to log in and access all site functionality without needing to create or log in to a user.
 
+
+
 # Photos (full CRUD)
 
 ## Create Photos
@@ -63,17 +65,10 @@ Registered users should be able to log into the website via the a button present
     * When I'm on the /images/:imageId page: 
       * I can click the "Delete" button to permanently delete a comment I have posted.
 
-# Albums
-## Creating an album
-* As a logged in user, I should be able to select photos I’ve made to create an album
-  * I should see a button to create a new album when I’m at the album tab of my user page.
-    * I should be presented with a form with a title and description fields for my album
-## Viewing albums
-* An albums' most recentupdates from users should be visible from the home page feed(?)
-* Albums should be visible under the album tab of each users profile
-## Updating/Deleting an album  
-* After creating a new album I should be shown my existing photos and be able to select which ones I would like to add to the album
-  * When viewing existing albums that I created I should see an option to edit them
-    * Selecting delete should remove my album but not its photos
-    * Selecting edit details should present me with a prepopulated form to edit the album title, description and option to select an album cover photo from images contained in the album
-    * Selecting edit photos should present me with  existing photos with previously selected photos prepopulated
+# Favorites
+## Selecting favorites
+* As a logged in user, I should be able to select photos to add them to my favorites
+  * when viewing images on a single image page I should see an star icon that I can click on to toggle whether an image is in my favorites, the icon should be filled in when it is in my favorites and should just be the outline when it is not in my favorites.
+## Viewing favorites 
+* As a logged in user, I should aggregately view my favorites from the favorites tab under my user profile.
+* I should also be able to remove toggle the favorite status from this page as well
