@@ -1,5 +1,5 @@
 <!--!!START SILENT -->
-# Snapr Clone
+# Database Schema and Backend Routes
 <!--!!END -->
 <!--!!ADD -->
 <!-- # `Snapr` -->
