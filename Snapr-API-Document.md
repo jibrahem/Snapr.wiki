@@ -63,7 +63,7 @@ POST /api/users/update/showcase
 POST /api/users/:id/details/:formType
 ```
 * Updates user profile details
-## Sessions
+## Session
 ```
 GET /api/auth/
 ```
@@ -80,52 +80,89 @@ Logs in a user
 DELETE /api/auth/
 ```
 Logs out a user
-Users
-```
-GET /api/systems/
-```
-Returns the information for all systems
-POST /api/systems/
 
-Creates a new system
-GET /api/systems/:id
-
-Returns the information for one system
-DELETE /api/systems/:id
-
-Deletes a system
-Characters
-GET /api/characters/
-
-Returns the information for all characters
-POST /api/characters/
-
-Creates a new character
-GET /api/characters/:id
-
-Returns the information for one character
-PUT /api/characters/:id
-
-Edits the information for one character
-DELETE /api/characters/:id
-
-Deletes a character
-POST /api/characters/:id/comments/
-
-Creates a new comment for a specific character
-Comments
-PUT /api/comments/:id
-
-Edits a comment
-DELETE /api/comments/:id
-
-Deletes a comment
 Images
-POST /api/images/
+```
+GET /api/images
+```
+* Returns all images
 
-Creates a new image
-DELETE /api/images/:id
+```
+GET /api/images/:id
+```
+* Returns details of specific image
 
-Deletes an image
-Footer
-© 2023 GitHub, Inc.
+```
+GET /api/images
+```
+* Returns all images
+
+```
+GET /api/images/current
+```
+* Returns all current user's images
+
+```
+GET /api/images/user/:id
+```
+* Returns all images owned by specified user
+
+```
+POST /api/images/:id/update
+```
+* updates image with specified id
+
+```
+DELETE /api/images/delete/:id
+```
+* deletes specified image by id
+
+```
+GET /api/images/showcase/:id
+```
+* Returns all showcase images for specified user id
+
+```
+POST /api/:id/images/
+```
+* Post an image
+
+### Comments
+
+```
+GET /api/comments/:id
+```
+* returns specified comment
+
+```
+POST /api/comments/:imageId/:userId
+```
+* posts comment to specified image
+
+```
+POST /api/comments/update/:id
+```
+* updates specified comment
+
+```
+DELETE /api/comments/:id/delete
+```
+* deletes specified comment
+
+### Favorites
+
+```
+GET /api/images/user_favorite
+```
+* returns list of images favorited by the user
+
+```
+POST /api/images/user_favorite
+```
+* Add an image to user favorites list
+
+```
+DELETE /api/images/delete/:userId/user_favorite/:imageId
+```
+* removes an image from the user's favorites list
+
