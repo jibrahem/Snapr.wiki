@@ -68,7 +68,7 @@ DELETE /api/auth/
 ```
 Logs out a user
 
-Images
+### Images
 ```
 GET /api/images
 ```
