@@ -19,6 +19,13 @@ Registered users should be able to log into the website via the a button present
 * Unregistered & Unauthorized users should be presented an option to experience the site as a guest without needing to sign up or log in.
   * The /signup and /login pages present a Demo button to log in and access all site functionality without needing to create or log in to a user.
 
+## User Profile
+* Registered users should be able to customize their public user profile
+  * Clicking the user profile icon on their user profile page should allow the user to upload a photo to set as their profile picture
+  * Clicking the user cover photo button on their user profile page should allow the user to upload a photo to set as their cover photo
+  * Selected the edit button on the biography or details section should open input forms to allow the user to update their profile details
+  * Selecting the edit button on the user showcase should open up a modal where the user can select what images will be displayed as their showcase from their uploaded images 
+
 
 
 # Photos (full CRUD)
